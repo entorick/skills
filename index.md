@@ -9,6 +9,7 @@ Registry of all skills maintained in this repository.
 | [teams-chat-export](skills/data-export/teams-chat-export/) | data-export | 导出本机 Teams 聊天记录为 markdown 全量历史（zaungast 直读本地缓存，含翻页去重与索引） |
 | [skill-mining](skills/meta/skill-mining/) | meta | 定期回顾 CLI agent 工作记录，识别值得沉淀的重复手工流程（扫描摘要 + 业务耦合度裁决） |
 | [self-update](skills/meta/self-update/) | meta | 从远端仓库 origin/main 拉取最新技能并重挂 symlink（git SHA 对比 + ff-only + stash 保护） |
+| [gulli-agentic-patterns](skills/meta/gulli-agentic-patterns/) | meta | Antonio Gulli《Agentic Design Patterns》知识库：提示链、路由、工具、规划、多智能体、MCP/A2A、RAG、安全与评估 |
 | [feishu](skills/integration/feishu/) | integration | 通过 lark-cli 访问飞书文档/表格/Wiki/多维表格/云空间（检测+安装+导出，含 --raw/wiki-unwrap/bot权限等踩坑修复） |
 | [cloud-llm-api](skills/integration/cloud-llm-api/) | integration | 调用国内云端大模型 API（DeepSeek/GLM/Kimi/百川/Azure OpenAI）—— endpoint、模型名、认证、思考开关、温度限制、上下文上限等实测坑点，附 probe.js 一键探活 |
 
