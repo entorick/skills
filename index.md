@@ -11,6 +11,7 @@ Registry of all skills maintained in this repository.
 | [self-update](skills/meta/self-update/) | meta | 从远端仓库 origin/main 拉取最新技能并重挂 symlink（git SHA 对比 + ff-only + stash 保护） |
 | [feishu](skills/integration/feishu/) | integration | 通过 lark-cli 访问飞书文档/表格/Wiki/多维表格/云空间（检测+安装+导出，含 --raw/wiki-unwrap/bot权限等踩坑修复） |
 | [cloud-llm-api](skills/integration/cloud-llm-api/) | integration | 调用国内云端大模型 API（DeepSeek/GLM/Kimi/百川/Azure OpenAI）—— endpoint、模型名、认证、思考开关、温度限制、上下文上限等实测坑点，附 probe.js 一键探活 |
+| [obsidian-local](skills/knowledge/obsidian-local/) | knowledge | 把知识/笔记/凭证归档到本地 Obsidian Vault，遵循 vault 根目录 CLAUDE.md 的归属判定与笔记规范（vault 位置读 ~/.config/obsidian-local/config.json） |
 
 ## 工具脚本
 
@@ -25,6 +26,7 @@ Registry of all skills maintained in this repository.
 - **data-export** — 本机应用数据导出与归档（Teams 聊天记录等）
 - **meta** — agent 自我迭代：从工作记录中挖掘并沉淀新能力
 - **integration** — 外部平台集成：本机 CLI 工具当作 MCP 用（飞书 lark-cli 等）
+- **knowledge** — 知识归档与笔记管理（obsidian-local 等）
 
 ## Usage
 

@@ -12,7 +12,7 @@ set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILLS_DIR="$REPO_ROOT/skills"
-TARGET_ROOTS=("$HOME/.claude/skills" "$HOME/.codebuddy/skills")
+TARGET_ROOTS=("$HOME/.claude/skills" "$HOME/.codebuddy/skills" "$HOME/.workbuddy/skills")
 
 MODE="install"
 if [[ "${1:-}" == "--remove" ]]; then
